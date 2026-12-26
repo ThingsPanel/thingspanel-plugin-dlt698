@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/dlt698
+module github.com/ThingsPanel/thingspanel-plugin-dlt698
 
 go 1.22
 
